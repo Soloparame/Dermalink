@@ -192,7 +192,7 @@ const LandingPage: React.FC = () => {
                     <div className="absolute inset-0 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:24px_24px]"></div>
                 </div>
 
-                <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+                <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-40 pb-16 md:pt-48 md:pb-32">
                     <div className="grid items-center gap-12 lg:grid-cols-2">
                         {/* Left column */}
                         <div className="text-center lg:text-left">
